@@ -4,7 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Aura Construction | Engineering Human Spaces",
+  title: "IronWall Construction | Engineering Human Spaces",
   description: "Bespoke architectural construction and high-end engineering solutions for modern living.",
 };
 

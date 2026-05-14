@@ -106,7 +106,7 @@ export default function Home() {
               className="max-w-2xl"
             >
               <div className="text-primary font-sans font-bold uppercase tracking-[0.4em] mb-4 text-xs md:text-sm">Standard of Excellence</div>
-              <h2 className="text-4xl md:text-6xl font-display font-black uppercase leading-[0.9]">THE <br />AURA METHOD</h2>
+              <h2 className="text-4xl md:text-6xl font-display font-black uppercase leading-[0.9]">THE <br />IRONWALL METHOD</h2>
             </motion.div>
             <div className="text-muted-foreground font-sans max-w-sm text-sm md:text-base border-l border-primary pl-6">
               Our 4-phase architectural lifecycle ensures structural legacy through engineering precision and artisanal execution.

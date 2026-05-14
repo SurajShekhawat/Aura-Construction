@@ -3,7 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, ArrowRight, MessageSquare, Landmark, Globe } from 'lucide-react';
+import { Mail, MapPin, ArrowRight, MessageSquare, Landmark, Globe } from 'lucide-react';
 
 export default function ContactPage() {
   return (
@@ -100,38 +100,12 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <div className="text-[10px] font-sans font-bold uppercase tracking-widest text-muted-foreground">General Inquiries</div>
-                  <div className="text-xl md:text-2xl font-display font-medium">hello@auraconst.com</div>
-                </div>
-              </div>
-              <div className="flex gap-4 md:gap-6 group">
-                <div className="w-10 h-10 md:w-12 md:h-12 border border-border flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all flex-shrink-0">
-                  <Phone size={18} />
-                </div>
-                <div>
-                  <div className="text-[10px] font-sans font-bold uppercase tracking-widest text-muted-foreground">Phone</div>
-                  <div className="text-xl md:text-2xl font-display font-medium">+1 (555) 789-0123</div>
+                  <div className="text-xl md:text-2xl font-display font-medium">info@ironwallconst.ca</div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div>
-            <h3 className="text-xs md:text-sm font-sans font-bold uppercase tracking-[0.3em] md:tracking-[0.4em] text-primary mb-6 md:mb-8">Our Studios</h3>
-            <div className="grid sm:grid-cols-2 gap-8 md:gap-12">
-              {[
-                { city: 'New York', address: '45 Industrial Ave, NY 10013', tel: '+1 (212) 555-0198' },
-                { city: 'London', address: '12 Bruton St, Mayfair, London', tel: '+44 20 7946 0123' },
-                { city: 'Dubai', address: 'Business Bay, Tower A, Level 45', tel: '+971 4 555 0123' },
-                { city: 'Singapore', address: 'Marina Bay Financial Centre', tel: '+65 6555 0123' }
-              ].map((loc, i) => (
-                <div key={i} className="space-y-2">
-                  <div className="text-lg md:text-xl font-display font-bold uppercase">{loc.city}</div>
-                  <div className="text-xs md:text-sm font-sans text-muted-foreground">{loc.address}</div>
-                  <div className="text-[10px] md:text-xs font-sans text-primary">{loc.tel}</div>
-                </div>
-              ))}
-            </div>
-          </div>
 
           <div className="p-8 md:p-12 border border-primary/20 bg-primary/5">
             <Globe className="text-primary mb-4 md:mb-6 w-8 h-8 md:w-10 md:h-10" />
